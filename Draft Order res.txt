@@ -1,0 +1,34 @@
+PICK — podstawowa kolejność:
+1. Tekteon
+2. Pelops
+3. Vestele
+4. Nekhret
+5. Joan
+6. Predator
+7. Komidus
+
+
+BAN — podstawowa kolejność:
+1. Solonar
+2. Orynyx
+3. Predator
+4. Shu-zhen
+5 
+
+
+LEADER:
+1. Joan
+2. Nekhret
+3. Vestele
+4. Predator
+5. Tekteon
+
+
+Skill ORDER:
+Gdy skille są dostępne#
+1. Tekteon A3>>A2>A1
+2.Pelops A3>A2>A1
+3.Vestele A3>A2>A1
+4.Nekhret A2>A3>A1
+5.Joan A2>A3>A1  A4(transform) nigdy nie użwyaj
+6.Predator i komidus bez zmian, tak samo jak w profilu Symbiont
